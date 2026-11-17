@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="speedBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#022c22" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#speedBg)" rx="16" />
+  <rect x="1" y="1" width="798" height="498" fill="none" stroke="#334155" stroke-width="2" rx="15" />
+
+  <!-- Window Bar -->
+  <rect x="30" y="25" width="740" height="38" fill="#1e293b" rx="8" />
+  <circle cx="55" cy="44" r="6" fill="#ef4444" />
+  <circle cx="75" cy="44" r="6" fill="#f59e0b" />
+  <circle cx="95" cy="44" r="6" fill="#10b981" />
+  <text x="120" y="48" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">مركز السرعة | Speed Center - Automotive Service Landing &amp; WhatsApp Booking</text>
+
+  <!-- Speed Center Mockup Layout -->
+  <!-- Hero Banner on Page -->
+  <g transform="translate(45, 80)">
+    <rect width="710" height="150" rx="8" fill="#111c35" stroke="#334155" />
+    <text x="35" y="45" font-family="sans-serif" font-weight="800" font-size="22" fill="#f8fafc">مركز السرعة لصيانة وخدمات السيارات</text>
+    <text x="35" y="75" font-family="sans-serif" font-size="13" fill="#94a3b8">أداء فائق، حجز فوري، وفحص شامل بأعلى المعايير الهندسية</text>
+
+    <!-- WhatsApp Booking CTA Button -->
+    <rect x="35" y="95" width="220" height="40" rx="6" fill="#10b981" />
+    <text x="55" y="120" font-family="sans-serif" font-weight="bold" font-size="13" fill="#ffffff">احجز موعدك عبر واتساب 💬</text>
+
+    <!-- Performance Badge -->
+    <rect x="520" y="30" width="160" height="90" rx="8" fill="#0b1120" stroke="#10b981" stroke-dasharray="4" />
+    <text x="545" y="60" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">Lighthouse Score</text>
+    <text x="560" y="95" font-family="sans-serif" font-weight="bold" font-size="28" fill="#10b981">100/100</text>
+  </g>
+
+  <!-- Services Grid -->
+  <g transform="translate(45, 250)">
+    <rect width="220" height="200" rx="8" fill="#111c35" stroke="#1e293b" />
+    <circle cx="50" cy="50" r="18" fill="#38bdf8" opacity="0.2" />
+    <text x="80" y="55" font-family="sans-serif" font-weight="bold" font-size="14" fill="#f8fafc">فحص وبرمجة كمبيوتر</text>
+    <text x="30" y="95" font-family="sans-serif" font-size="11" fill="#94a3b8">تشخيص دقيق لأعطال الحساسات والمحرك</text>
+    <rect x="30" y="145" width="160" height="30" rx="4" fill="#1e293b" stroke="#334155" />
+    <text x="55" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="#38bdf8">حجز خدمة الفحص &gt;</text>
+
+    <rect x="245" width="220" height="200" rx="8" fill="#111c35" stroke="#1e293b" />
+    <circle cx="295" cy="50" r="18" fill="#f59e0b" opacity="0.2" />
+    <text x="325" y="55" font-family="sans-serif" font-weight="bold" font-size="14" fill="#f8fafc">صيانة دورية وسريعة</text>
+    <text x="275" y="95" font-family="sans-serif" font-size="11" fill="#94a3b8">تغيير زيوت وفلاتر وفحمات بأفضل قطع الغيار</text>
+    <rect x="275" y="145" width="160" height="30" rx="4" fill="#1e293b" stroke="#334155" />
+    <text x="300" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="#f59e0b">حجز الصيانة الدورية &gt;</text>
+
+    <rect x="490" width="220" height="200" rx="8" fill="#111c35" stroke="#1e293b" />
+    <circle cx="540" cy="50" r="18" fill="#10b981" opacity="0.2" />
+    <text x="570" y="55" font-family="sans-serif" font-weight="bold" font-size="14" fill="#f8fafc">تكييف وكهرباء السيارات</text>
+    <text x="520" y="95" font-family="sans-serif" font-size="11" fill="#94a3b8">شحن فريون وفحص الدوائر الكهربائية والبطاريات</text>
+    <rect x="520" y="145" width="160" height="30" rx="4" fill="#1e293b" stroke="#334155" />
+    <text x="545" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="#10b981">حجز فحص التكييف &gt;</text>
+  </g>
+</svg>
+

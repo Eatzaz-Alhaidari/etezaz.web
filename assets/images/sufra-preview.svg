@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sufraBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="sufraAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#sufraBg)" rx="16" />
+  <rect x="1" y="1" width="798" height="498" fill="none" stroke="#334155" stroke-width="2" rx="15" />
+
+  <!-- Window Bar -->
+  <rect x="30" y="25" width="740" height="38" fill="#1e293b" rx="8" />
+  <circle cx="55" cy="44" r="6" fill="#ef4444" />
+  <circle cx="75" cy="44" r="6" fill="#f59e0b" />
+  <circle cx="95" cy="44" r="6" fill="#10b981" />
+  <text x="120" y="48" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">سفرة | Sufra - Order State Machine &amp; Multi-Role Engine</text>
+
+  <!-- Content Grid -->
+  <!-- 3 Roles Banner -->
+  <g transform="translate(45, 80)">
+    <rect width="220" height="55" rx="8" fill="#111c35" stroke="#334155" />
+    <circle cx="30" cy="27" r="12" fill="#38bdf8" opacity="0.2" />
+    <text x="55" y="24" font-family="sans-serif" font-weight="bold" font-size="12" fill="#f8fafc">Customer Portal</text>
+    <text x="55" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Cart, Orders, Reviews</text>
+
+    <rect x="245" width="220" height="55" rx="8" fill="#111c35" stroke="#334155" />
+    <circle cx="275" cy="27" r="12" fill="#f43f5e" opacity="0.2" />
+    <text x="300" y="24" font-family="sans-serif" font-weight="bold" font-size="12" fill="#f8fafc">Restaurant Dashboard</text>
+    <text x="300" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Menu, Kitchen Queue</text>
+
+    <rect x="490" width="220" height="55" rx="8" fill="#111c35" stroke="#334155" />
+    <circle cx="520" cy="27" r="12" fill="#10b981" opacity="0.2" />
+    <text x="545" y="24" font-family="sans-serif" font-weight="bold" font-size="12" fill="#f8fafc">Admin Supervisor</text>
+    <text x="545" y="42" font-family="sans-serif" font-size="10" fill="#94a3b8">Policies, Coupons, Audits</text>
+  </g>
+
+  <!-- State Machine Flow Visualization -->
+  <g transform="translate(45, 160)">
+    <rect width="710" height="135" rx="10" fill="#0f172a" stroke="#1e293b" />
+    <text x="25" y="30" font-family="'JetBrains Mono', monospace" font-size="12" fill="#a855f7">Strict Order State Machine (No Invalid State Skips)</text>
+
+    <!-- State 1 -->
+    <g transform="translate(25, 55)">
+      <rect width="115" height="55" rx="6" fill="#1e293b" stroke="#38bdf8" />
+      <text x="15" y="25" font-family="sans-serif" font-weight="bold" font-size="11" fill="#f8fafc">1. Pending</text>
+      <text x="15" y="42" font-family="sans-serif" font-size="9" fill="#94a3b8">New Order Placed</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M 145 82 L 165 82" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+
+    <!-- State 2 -->
+    <g transform="translate(170, 55)">
+      <rect width="115" height="55" rx="6" fill="#1e293b" stroke="#f59e0b" />
+      <text x="15" y="25" font-family="sans-serif" font-weight="bold" font-size="11" fill="#f8fafc">2. Preparing</text>
+      <text x="15" y="42" font-family="sans-serif" font-size="9" fill="#94a3b8">Kitchen Accepted</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M 290 82 L 310 82" stroke="#64748b" stroke-width="2" />
+
+    <!-- State 3 -->
+    <g transform="translate(315, 55)">
+      <rect width="115" height="55" rx="6" fill="#1e293b" stroke="#8b5cf6" />
+      <text x="15" y="25" font-family="sans-serif" font-weight="bold" font-size="11" fill="#f8fafc">3. Ready</text>
+      <text x="15" y="42" font-family="sans-serif" font-size="9" fill="#94a3b8">Awaiting Courier</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M 435 82 L 455 82" stroke="#64748b" stroke-width="2" />
+
+    <!-- State 4 -->
+    <g transform="translate(460, 55)">
+      <rect width="115" height="55" rx="6" fill="#1e293b" stroke="#ec4899" />
+      <text x="15" y="25" font-family="sans-serif" font-weight="bold" font-size="11" fill="#f8fafc">4. On the way</text>
+      <text x="15" y="42" font-family="sans-serif" font-size="9" fill="#94a3b8">Dispatched</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M 580 82 L 600 82" stroke="#64748b" stroke-width="2" />
+
+    <!-- State 5 -->
+    <g transform="translate(605, 55)">
+      <rect width="90" height="55" rx="6" fill="#1e293b" stroke="#10b981" />
+      <text x="12" y="25" font-family="sans-serif" font-weight="bold" font-size="11" fill="#10b981">5. Delivered</text>
+      <text x="12" y="42" font-family="sans-serif" font-size="9" fill="#94a3b8">Finished ✓</text>
+    </g>
+  </g>
+
+  <!-- Livewire Reactive Interface Box -->
+  <g transform="translate(45, 315)">
+    <rect width="710" height="150" rx="8" fill="#111c35" stroke="#334155" />
+    <rect width="710" height="30" rx="8" fill="#1e293b" />
+    <text x="20" y="20" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">Livewire Reactive Cart &amp; Coupons</text>
+
+    <text x="25" y="60" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">&lt;livewire:cart-manager :coupon="DISCOUNT20" /&gt;</text>
+    <text x="25" y="85" font-family="'JetBrains Mono', monospace" font-size="11" fill="#f43f5e">Policy: OrderPolicy::canUpdateStatus($user, $order, $newStatus) // Strict isolation</text>
+    <text x="25" y="110" font-family="'JetBrains Mono', monospace" font-size="11" fill="#10b981">FeatureTests: test_order_cannot_skip_from_pending_to_delivered() // PASSED ✓</text>
+  </g>
+</svg>
+

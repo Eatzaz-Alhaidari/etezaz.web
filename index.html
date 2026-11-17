@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Etezaz Alhaidari | مطورة Laravel للأنظمة الخلفية</title>
+  <meta name="description" content="الموقع الشخصي للمهندسة Etezaz Alhaidari - مطورة Laravel للأنظمة الخلفية (Junior Backend Developer)، خريجة تقنية معلومات 2026. متخصصة في بناء وتطوير أنظمة خلفية آمنة، RESTful APIs، وقواعد بيانات MySQL.">
+  <meta name="author" content="Etezaz Alhaidari">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://etezaz.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://etezaz.com/">
+  <meta property="og:site_name" content="Etezaz Alhaidari Portfolio">
+  <meta property="og:title" content="Etezaz Alhaidari | مطورة Laravel للأنظمة الخلفية">
+  <meta property="og:description" content="الموقع الشخصي للمهندسة Etezaz Alhaidari - مطورة Laravel للأنظمة الخلفية (Junior Backend Developer)، خريجة تقنية معلومات 2026. متخصصة في بناء وتطوير أنظمة خلفية آمنة، RESTful APIs، وقواعد بيانات MySQL.">
+  <meta property="og:image" content="https://etezaz.com/assets/images/sakhr-preview.jpg">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://etezaz.com/">
+  <meta name="twitter:title" content="Etezaz Alhaidari | مطورة Laravel للأنظمة الخلفية">
+  <meta name="twitter:description" content="الموقع الشخصي للمهندسة Etezaz Alhaidari - مطورة Laravel للأنظمة الخلفية (Junior Backend Developer)، خريجة تقنية معلومات 2026.">
+  <meta name="twitter:image" content="https://etezaz.com/assets/images/sakhr-preview.jpg">
+
+  <!-- Theme Color for Mobile Browsers -->
+  <meta name="theme-color" content="#0b1120">
+
+  <!-- Favicon (بنفسجي بسيط وحديث) -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Google Fonts: IBM Plex Sans Arabic + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+
+  <!-- رابط التخطي للوصول السريع للمحتوى عبر لوحة المفاتيح (a11y) -->
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- ======================================================================
+       Header: Fixed, thin bottom border, NO shadow
+       ====================================================================== -->
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <!-- Brand / Logo -->
+      <a href="#hero" class="brand" aria-label="Etezaz Alhaidari">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span data-i18n="brandName">Etezaz Alhaidari</span>
+        <span class="brand-role" data-i18n="brandRole">Laravel Backend</span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active" data-nav="hero" data-i18n="nav.hero">الرئيسية</a></li>
+          <li><a href="#projects" class="nav-link" data-nav="projects" data-i18n="nav.projects">المشاريع</a></li>
+          <li><a href="#research" class="nav-link" data-nav="research" data-i18n="nav.research">الأبحاث</a></li>
+          <li><a href="#skills" class="nav-link" data-nav="skills" data-i18n="nav.skills">المهارات</a></li>
+          <li><a href="#about" class="nav-link" data-nav="about" data-i18n="nav.about">عني</a></li>
+          <li><a href="#contact" class="nav-link" data-nav="contact" data-i18n="nav.contact">التواصل</a></li>
+        </ul>
+      </nav>
+
+      <!-- Actions: Language Toggle & Mobile Hamburger -->
+      <div class="header-actions">
+        <!-- Language Toggle Button: (عربي | EN) -->
+        <button id="lang-toggle" class="btn-lang" type="button" aria-label="تبديل اللغة (عربي / English)">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span class="lang-label lang-label-ar active">عربي</span>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <span class="lang-label lang-label-en">EN</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button (Hamburger / Close) -->
+        <button id="menu-toggle" class="btn-menu" type="button" aria-label="فتح القائمة الرئيسية" aria-expanded="false" aria-controls="nav-menu">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       Main Content
+       ====================================================================== -->
+  <main id="main-content">
+
+    <!-- 1. Hero Section -->
+    <section id="hero" class="section hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-greeting" data-i18n="hero.greeting">مرحباً، أنا</p>
+            <h1 class="hero-name" data-i18n="hero.name">Etezaz Alhaidari</h1>
+            <p class="hero-subname" data-i18n="hero.nameArabic">إعتزاز الحيدري</p>
+
+            <h2 class="hero-role" data-i18n="hero.title">Junior Laravel Backend Developer</h2>
+
+            <p class="hero-description" data-i18n="hero.description">
+              متخصصة في بناء وتطوير أنظمة خلفية متينة وآمنة باستخدام Laravel، مع التركيز على تصميم واجهات برمجة التطبيقات (APIs)، إدارة الصلاحيات المتقدمة، وهيكلة قواعد البيانات بكفاءة عالية.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span data-i18n="hero.btnWork">شاهدي أعمالي</span>
+                <svg class="icon icon-sm icon-arrow-end" viewBox="0 0 24 24" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                <span data-i18n="hero.btnContact">تواصلي معي</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <a href="https://github.com/Eatzaz-Alhaidari" target="_blank" rel="noopener noreferrer" class="social-link" data-i18n-attr="aria-label:hero.githubTitle,title:hero.githubTitle" aria-label="حساب GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </a>
+              <a href="https://linkedin.com/in/etezaz-alhaidari" target="_blank" rel="noopener noreferrer" class="social-link" data-i18n-attr="aria-label:hero.linkedinTitle,title:hero.linkedinTitle" aria-label="حساب LinkedIn" title="LinkedIn">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="https://wa.me/967778119982" target="_blank" rel="noopener noreferrer" class="social-link" data-i18n-attr="aria-label:hero.whatsappTitle,title:hero.whatsappTitle" aria-label="واتساب" title="WhatsApp">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9l-5.05.9"></path>
+                  <path d="M9 10a.5.5 0 0 0 1 0v-1a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- صورة الملف الشخصي -->
+          <div class="hero-avatar-wrapper" id="hero-avatar">
+            <div class="hero-avatar-frame">
+              <img src="assets/images/profile.jpg" alt="إعتزاز الحيدري | Etezaz Alhaidari" class="hero-avatar-img" width="304" height="304" loading="eager" data-i18n-attr="alt:hero.avatarAlt">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Projects Section (Phase 2) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="sections.projectsTitle">المشاريع المميزة</h2>
+          <p class="section-subtitle" data-i18n="sections.projectsSubtitle">
+            نماذج عملية من الأنظمة الخلفية وقواعد البيانات والواجهات البرمجية التي قمت بهندستها وتطويرها
+          </p>
+        </div>
+        <div class="projects-container" id="projects-container"></div>
+      </div>
+    </section>
+
+    <!-- 3. Research Section (Phase 2) -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="sections.researchTitle">بحث ومنشورات</h2>
+          <p class="section-subtitle" data-i18n="sections.researchSubtitle">
+            مساهمات في البحث العلمي وتحليل الأنظمة في مجال أمان المحافظ الرقمية
+          </p>
+        </div>
+
+        <article class="research-card">
+          <div class="research-header">
+            <span class="research-badge">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path>
+                <path d="M6 6h10"></path>
+                <path d="M6 10h10"></path>
+              </svg>
+              <span data-i18n="researchUI.badge">ورقة بحثية منشورة (2026)</span>
+            </span>
+            <span class="research-status-badge" data-i18n="researchUI.statusBadge">نُشر رسمياً</span>
+          </div>
+
+          <h3 class="research-title" data-i18n="researchUI.paperTitle">
+            Mechanism of Fraud Detection and Prevention in Electronic Wallets Using Artificial Intelligence
+          </h3>
+
+          <div class="research-meta-grid">
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="researchUI.journalLabel">جهة النشر:</span>
+              <span class="meta-val" data-i18n="researchUI.journalName">مجلة جامعة الرازي لعلوم الحاسوب وتقنية المعلومات (RUJCST - ISSN-L 3007-5084)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="researchUI.yearLabel">سنة النشر:</span>
+              <span class="meta-val" data-i18n="researchUI.yearValue">2026</span>
+            </div>
+          </div>
+
+          <div class="research-contribution-box">
+            <span class="contribution-label" data-i18n="researchUI.roleLabel">مساهمتي في البحث:</span>
+            <p class="contribution-desc" data-i18n="researchUI.roleDesc">
+              مساهمة في تحليل المتطلبات، مراجعة الأدبيات العلمية، وبناء النموذج الأولي (Prototype).
+            </p>
+          </div>
+
+          <p class="research-abstract" data-i18n="researchUI.abstract">
+            ورقة علمية منشورة تركز على اكتشاف الثغرات الأمنية في المحافظ الإلكترونية وتطبيق خوارزميات الذكاء الاصطناعي وتعلم الآلة (مثل Random Forest وDecision Trees) لحماية بيانات المستخدمين ومنع الاحتيال المالي اللحظي في بيئات الدفع الرقمي.
+          </p>
+
+          <div class="research-actions">
+            <a href="https://scholar.google.com/scholar?q=Mechanism+of+Fraud+Detection+and+Prevention+in+Electronic+Wallets+Using+Artificial+Intelligence" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="research-paper-link">
+              <span data-i18n="researchUI.btnRead">عرض الورقة على Google Scholar</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section (Phase 3: خلفية #F8F6FC لتمييز القسم، بدون نسب وبدون أشرطة) -->
+    <section id="skills" class="section section-light-tint">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="sections.skillsTitle">المهارات التقنية</h2>
+          <p class="section-subtitle" data-i18n="sections.skillsSubtitle">
+            الأدوات والمفاهيم البرمجية التي أعتمد عليها في بناء أنظمة خلفية آمنة وعالية الأداء
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- 1. Backend -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-badge" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                  <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                  <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                </svg>
+              </div>
+              <h3 class="skill-card-title" data-i18n="skillsUI.catBackend">الأنظمة الخلفية (Backend)</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>PHP</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Laravel Framework</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>MVC Architecture</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Object-Oriented Programming (OOP)</span></li>
+            </ul>
+          </div>
+
+          <!-- 2. APIs & Security -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-badge" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <h3 class="skill-card-title" data-i18n="skillsUI.catSecurity">واجهات APIs والأمان</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>RESTful APIs</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Laravel Sanctum</span></li>
+            </ul>
+          </div>
+
+          <!-- 3. Data & Performance -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-badge" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3 class="skill-card-title" data-i18n="skillsUI.catData">البيانات والأداء العالي</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>MySQL Database</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>تصميم المخططات (Schema Design)</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Database Migrations &amp; Seeders</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Database Indexing</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>تحسين الاستعلامات (Query Optimization)</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Redis In-Memory Cache</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Caching Strategies</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Queues &amp; Background Jobs</span></li>
+            </ul>
+          </div>
+
+          <!-- 4. Quality & Tools -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-badge" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <h3 class="skill-card-title" data-i18n="skillsUI.catQuality">الجودة والأدوات البرمجية</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>PHPUnit &amp; Pest Testing</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Postman (API Testing &amp; Suites)</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Git Version Control</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>GitHub Collaboration</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Composer Package Manager</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Debugging &amp; Exception Handling</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>توثيق الـ API (API Documentation)</span></li>
+            </ul>
+          </div>
+
+          <!-- 5. Deployment & Additional -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-badge" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                  <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                </svg>
+              </div>
+              <h3 class="skill-card-title" data-i18n="skillsUI.catDevOps">النشر والتقنيات الإضافية</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Hostinger VPS Hosting</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>SSL / TLS Security Certificates</span></li>
+            </ul>
+
+            <h4 class="skill-subheading" data-i18n="skillsUI.additionalBadge">تقنيات إضافية:</h4>
+            <ul class="skill-list">
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Flutter &amp; Dart</span></li>
+              <li class="skill-item"><svg class="icon skill-check-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>C++ Programming</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. About Section (Phase 3: خلفية #F8F6FC لتمييز القسم) -->
+    <section id="about" class="section section-light-tint">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="sections.aboutTitle">نبذة عني</h2>
+          <p class="section-subtitle" data-i18n="sections.aboutSubtitle">
+            مسيرتي في هندسة البرمجيات، شغفي بالأنظمة الخلفية، وخلفيتي الأكاديمية
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Bio Paragraph (نص بديل أستبدله أنا) -->
+          <div class="about-card">
+            <p class="about-bio-text" data-i18n="aboutUI.bio">
+              خريجة عام 2026 متخصصة في هندسة وتطوير الأنظمة الخلفية (Backend Development). أركز على بناء حلول برمجية مستقرة وقابلة للتوسع باستخدام Laravel، مع اهتمام عميق بتنظيم طبقات الكود، تأمين واجهات الـ APIs، وتصميم قواعد بيانات علائقية محكمة تضمن سلامة وسرعة تدفق البيانات في بيئات العمل الحقيقية.
+            </p>
+            <div class="about-badge-tag">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span data-i18n="aboutUI.gradBadge">خريجة تقنية معلومات 2026</span>
+            </div>
+          </div>
+
+          <!-- Quick Facts Card (معلومات سريعة) -->
+          <div class="about-card">
+            <h3 class="about-facts-title" data-i18n="aboutUI.highlightsTitle">معلومات سريعة</h3>
+            <ul class="about-facts-list">
+              <li class="about-fact-item">
+                <span class="fact-label" data-i18n="aboutUI.eduLabel">المؤهل والتخصص:</span>
+                <span class="fact-value" data-i18n="aboutUI.eduValue">بكالوريوس تقنية المعلومات، جامعة الرازي (2022 - 2026)</span>
+              </li>
+              <li class="about-fact-item">
+                <span class="fact-label" data-i18n="aboutUI.langLabel">اللغات:</span>
+                <span class="fact-value" data-i18n="aboutUI.langValue">العربية (لغة أم) • الإنجليزية (مستوى مهني وعملي)</span>
+              </li>
+              <li class="about-fact-item">
+                <span class="fact-label" data-i18n="aboutUI.locLabel">المدينة الحالية:</span>
+                <span class="fact-value" data-i18n="aboutUI.locValue">المملكة العربية السعودية، جدة</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section (Phase 3: أزرار تواصل مباشرة بدون نموذج مراسلة) -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="sections.contactTitle">تواصلي معي</h2>
+          <p class="section-subtitle" data-i18n="sections.contactSubtitle">
+            أرحب دائماً بالفرص المهنية الجديدة، مناقشة المشاريع البرمجية، وبناء الشراكات التقنية
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <p class="contact-intro-text" data-i18n="contactUI.intro">
+            يسعدني دائماً التواصل لبحث فرص العمل المناسبة (Full-time / Remote)، الاستشارات التقنية، أو التعاون في مشاريع برمجية جديدة. اختر الوسيلة الأنسب لك وسأرد في أقرب وقت:
+          </p>
+
+          <div class="contact-buttons-grid">
+            <!-- WhatsApp Button with Pre-filled message in page language -->
+            <a href="https://wa.me/967778119982?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D8%B2%D8%8C%20%D8%A7%D8%B7%D9%84%D8%B9%D8%AA%20%D8%B9%D9%84%D9%89%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%20%D9%88%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5..." target="_blank" rel="noopener noreferrer" class="btn-contact-action btn-whatsapp" id="contact-whatsapp-btn">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9l-5.05.9"></path>
+                <path d="M9 10a.5.5 0 0 0 1 0v-1a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"></path>
+              </svg>
+              <span data-i18n="contactUI.btnWhatsapp">محادثة عبر واتساب</span>
+            </a>
+
+            <!-- Email (mailto) -->
+            <a href="mailto:eatzazfakhr@gmail.com?subject=Contact%20regarding%20Backend%20opportunity" class="btn-contact-action btn-email">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span data-i18n="contactUI.btnEmail">إرسال بريد إلكتروني</span>
+            </a>
+
+            <!-- GitHub Profile -->
+            <a href="https://github.com/Eatzaz-Alhaidari" target="_blank" rel="noopener noreferrer" class="btn-contact-action btn-social-profile">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span data-i18n="contactUI.btnGithub">مستودعات GitHub</span>
+            </a>
+
+            <!-- LinkedIn Profile -->
+            <a href="https://linkedin.com/in/etezaz-alhaidari" target="_blank" rel="noopener noreferrer" class="btn-contact-action btn-social-profile">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span data-i18n="contactUI.btnLinkedin">ملف LinkedIn الشخصي</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       Footer: Simple, dynamic year, section links
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <!-- Section Navigation Links in Footer -->
+      <ul class="footer-nav-list" aria-label="Quick Section Links">
+        <li><a href="#hero" class="footer-nav-link" data-i18n="nav.hero">الرئيسية</a></li>
+        <li><a href="#projects" class="footer-nav-link" data-i18n="nav.projects">المشاريع</a></li>
+        <li><a href="#research" class="footer-nav-link" data-i18n="nav.research">الأبحاث</a></li>
+        <li><a href="#skills" class="footer-nav-link" data-i18n="nav.skills">المهارات</a></li>
+        <li><a href="#about" class="footer-nav-link" data-i18n="nav.about">عني</a></li>
+        <li><a href="#contact" class="footer-nav-link" data-i18n="nav.contact">التواصل</a></li>
+      </ul>
+
+      <!-- Dynamic Copyright -->
+      <p class="footer-copy-text">
+        <span data-i18n="footer.copyPrefix">جميع الحقوق محفوظة © </span><span id="current-year">2026</span><span data-i18n="footer.copySuffix"> Etezaz Alhaidari</span>
+      </p>
+
+      <p class="footer-meta-info" data-i18n="footer.contactSummary">
+        الإيميل: eatzazfakhr@gmail.com | واتساب: 778119982 967+ | الموقع: المملكة العربية السعودية، جدة
+      </p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript Module -->
+  <script type="module" src="js/main.js?v=6"></script>
+</body>
+</html>

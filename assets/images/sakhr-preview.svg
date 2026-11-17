@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0b1120" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#e11d48" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bgGrad)" rx="16" />
+  <rect x="1" y="1" width="798" height="498" fill="none" stroke="#334155" stroke-width="2" rx="15" />
+
+  <!-- Mockup Window Bar -->
+  <rect x="30" y="25" width="740" height="38" fill="#1e293b" rx="8" />
+  <circle cx="55" cy="44" r="6" fill="#ef4444" />
+  <circle cx="75" cy="44" r="6" fill="#f59e0b" />
+  <circle cx="95" cy="44" r="6" fill="#10b981" />
+  <rect x="120" y="34" width="260" height="20" rx="4" fill="#0f172a" />
+  <text x="135" y="48" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94a3b8">https://sakhr.etezaz.com</text>
+
+  <!-- Dashboard Overview Mockup -->
+  <!-- Sidebar -->
+  <rect x="30" y="75" width="160" height="395" fill="#111c35" rx="6" />
+  <rect x="50" y="95" width="120" height="24" rx="4" fill="url(#accentGrad)" opacity="0.9" />
+  <text x="65" y="111" font-family="sans-serif" font-weight="bold" font-size="12" fill="#ffffff">صخر | SAKHR</text>
+  
+  <rect x="50" y="140" width="120" height="14" rx="3" fill="#1e293b" />
+  <rect x="50" y="165" width="100" height="14" rx="3" fill="#1e293b" />
+  <rect x="50" y="190" width="110" height="14" rx="3" fill="#1e293b" />
+  <rect x="50" y="215" width="90" height="14" rx="3" fill="#1e293b" />
+  <rect x="50" y="250" width="120" height="20" rx="4" fill="rgba(244,63,94,0.15)" stroke="rgba(244,63,94,0.3)" />
+  <text x="62" y="264" font-family="'JetBrains Mono', monospace" font-size="10" fill="#f43f5e">45+ REST APIs</text>
+
+  <!-- Main Content Area -->
+  <rect x="205" y="75" width="565" height="395" fill="url(#cardGrad)" rx="6" />
+
+  <!-- Metric Cards -->
+  <g transform="translate(225, 95)">
+    <rect width="160" height="75" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="15" y="25" font-family="sans-serif" font-size="11" fill="#94a3b8">Multi-Vendor Sync</text>
+    <text x="15" y="52" font-family="sans-serif" font-weight="bold" font-size="20" fill="#38bdf8">Redis &amp; Queues</text>
+  </g>
+  <g transform="translate(400, 95)">
+    <rect width="170" height="75" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="15" y="25" font-family="sans-serif" font-size="11" fill="#94a3b8">Database Schema</text>
+    <text x="15" y="52" font-family="sans-serif" font-weight="bold" font-size="20" fill="#f43f5e">30+ Relational Tables</text>
+  </g>
+  <g transform="translate(585, 95)">
+    <rect width="170" height="75" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="15" y="25" font-family="sans-serif" font-size="11" fill="#94a3b8">E-Wallet &amp; Accounting</text>
+    <text x="15" y="52" font-family="sans-serif" font-weight="bold" font-size="20" fill="#10b981">Idempotent APIs</text>
+  </g>
+
+  <!-- Interactive Chart & Terminal Mockup -->
+  <g transform="translate(225, 185)">
+    <rect width="530" height="265" rx="8" fill="#0b1120" stroke="#1e293b" />
+    <!-- Terminal Header -->
+    <rect width="530" height="30" rx="8" fill="#16223f" />
+    <text x="20" y="20" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">Laravel Backend Architecture • Merchant &amp; Admin Hub</text>
+    
+    <!-- Code / Data Simulation -->
+    <text x="20" y="60" font-family="'JetBrains Mono', monospace" font-size="12" fill="#64748b">// Real-time WebSocket &amp; Webhook Handler</text>
+    <text x="20" y="85" font-family="'JetBrains Mono', monospace" font-size="12" fill="#f43f5e">POST /api/v1/wallet/transactions/process</text>
+    <text x="20" y="110" font-family="'JetBrains Mono', monospace" font-size="12" fill="#94a3b8">Headers: { "X-Idempotency-Key": "UUID-v4", "Authorization": "Bearer Sanctum" }</text>
+    
+    <!-- Graphic Bars / Database Nodes -->
+    <line x1="20" y1="135" x2="510" y2="135" stroke="#1e293b" stroke-width="1" />
+    
+    <rect x="25" y="155" width="140" height="70" rx="6" fill="#111c35" stroke="#334155" />
+    <text x="40" y="180" font-family="sans-serif" font-size="11" fill="#f8fafc">Excel Batch Importer</text>
+    <text x="40" y="205" font-family="'JetBrains Mono', monospace" font-size="10" fill="#10b981">Row-by-Row Audited ✓</text>
+
+    <rect x="180" y="155" width="140" height="70" rx="6" fill="#111c35" stroke="#334155" />
+    <text x="195" y="180" font-family="sans-serif" font-size="11" fill="#f8fafc">Flutter Mobile Sync</text>
+    <text x="195" y="205" font-family="'JetBrains Mono', monospace" font-size="10" fill="#38bdf8">WebSockets &amp; Events</text>
+
+    <rect x="335" y="155" width="175" height="70" rx="6" fill="#111c35" stroke="#334155" />
+    <text x="350" y="180" font-family="sans-serif" font-size="11" fill="#f8fafc">Production Linux VPS</text>
+    <text x="350" y="205" font-family="'JetBrains Mono', monospace" font-size="10" fill="#f43f5e">Nginx + SSL + Supervisor</text>
+  </g>
+</svg>
+
