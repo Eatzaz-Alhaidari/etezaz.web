@@ -6,7 +6,7 @@
 export const translations = {
   ar: {
     pageTitle: "Etezaz Alhaidari | مطورة Laravel للأنظمة الخلفية",
-    metaDescription: "الموقع الشخصي للمهندسة Etezaz Alhaidari - مطورة Laravel للأنظمة الخلفية (Junior Backend Developer)، خريجة تقنية معلومات 2026. متخصصة في بناء وتطوير أنظمة خلفية آمنة، RESTful APIs، وقواعد بيانات MySQL.",
+    metaDescription: "الموقع الشخصي للمهندسة Etezaz Alhaidari - مطورة Laravel للأنظمة الخلفية (Junior Backend Developer)، خريجة تقنية معلومات. متخصصة في بناء وتطوير أنظمة خلفية آمنة، RESTful APIs، وقواعد بيانات MySQL.",
     skipLink: "تخطي إلى المحتوى الرئيسي",
     brandName: "Etezaz Alhaidari",
     brandRole: "Laravel Backend",
@@ -22,7 +22,7 @@ export const translations = {
     menuToggleOpen: "فتح القائمة الرئيسية",
     menuToggleClose: "إغلاق القائمة الرئيسية",
     hero: {
-      badge: "خريجة 2026",
+      badge: "خريجة تقنية معلومات",
       greeting: "مرحباً، أنا",
       name: "Etezaz Alhaidari",
       nameArabic: "إعتزاز الحيدري",
@@ -59,12 +59,10 @@ export const translations = {
       placeholderNotice: "[placeholder: الرابط قيد التجهيز]"
     },
     researchUI: {
-      badge: "ورقة بحثية منشورة (2026)",
+      badge: "ورقة بحثية منشورة",
       paperTitle: "Mechanism of Fraud Detection and Prevention in Electronic Wallets Using Artificial Intelligence",
       journalLabel: "جهة النشر:",
       journalName: "مجلة جامعة الرازي لعلوم الحاسوب وتقنية المعلومات (RUJCST - ISSN-L 3007-5084)",
-      yearLabel: "سنة النشر:",
-      yearValue: "2026",
       roleLabel: "مساهمتي في البحث:",
       roleDesc: "مساهمة في تحليل المتطلبات، مراجعة الأدبيات العلمية، وبناء النموذج الأولي (Prototype).",
       abstract: "ورقة علمية منشورة تركز على اكتشاف الثغرات الأمنية في المحافظ الإلكترونية وتطبيق خوارزميات الذكاء الاصطناعي وتعلم الآلة (مثل Random Forest وDecision Trees) لحماية بيانات المستخدمين ومنع الاحتيال المالي اللحظي في بيئات الدفع الرقمي.",
@@ -80,15 +78,15 @@ export const translations = {
       additionalBadge: "تقنيات إضافية:"
     },
     aboutUI: {
-      bio: "خريجة عام 2026 متخصصة في هندسة وتطوير الأنظمة الخلفية (Backend Development). أركز على بناء حلول برمجية مستقرة وقابلة للتوسع باستخدام Laravel، مع اهتمام عميق بتنظيم طبقات الكود، تأمين واجهات الـ APIs، وتصميم قواعد بيانات علائقية محكمة تضمن سلامة وسرعة تدفق البيانات في بيئات العمل الحقيقية.",
+      bio: "خريجة تقنية معلومات متخصصة في هندسة وتطوير الأنظمة الخلفية (Backend Development). أركز على بناء حلول برمجية مستقرة وقابلة للتوسع باستخدام Laravel، مع اهتمام عميق بتنظيم طبقات الكود، تأمين واجهات الـ APIs، وتصميم قواعد بيانات علائقية محكمة تضمن سلامة وسرعة تدفق البيانات في بيئات العمل الحقيقية.",
       highlightsTitle: "معلومات سريعة",
       eduLabel: "المؤهل والتخصص:",
-      eduValue: "بكالوريوس تقنية المعلومات، جامعة الرازي (2022 - 2026)",
+      eduValue: "بكالوريوس تقنية المعلومات، جامعة الرازي",
       langLabel: "اللغات:",
       langValue: "العربية (لغة أم) • الإنجليزية (مستوى مهني وعملي)",
       locLabel: "المدينة الحالية:",
       locValue: "المملكة العربية السعودية، جدة",
-      gradBadge: "خريجة تقنية معلومات 2026"
+      gradBadge: "خريجة تقنية معلومات"
     },
     contactUI: {
       intro: "يسعدني دائماً التواصل لبحث فرص العمل المناسبة (Full-time / Remote)، الاستشارات التقنية، أو التعاون في مشاريع برمجية جديدة. اختر الوسيلة الأنسب لك وسأرد في أقرب وقت:",
@@ -100,14 +98,14 @@ export const translations = {
     },
     footer: {
       copyPrefix: "جميع الحقوق محفوظة © ",
-      copySuffix: " Etezaz Alhaidari",
+      copySuffix: "Etezaz Alhaidari",
       contactSummary: "الإيميل: eatzazfakhr@gmail.com | واتساب: 778119982 967+ | الموقع: المملكة العربية السعودية، جدة",
       backToTop: "العودة للأعلى"
     }
   },
   en: {
     pageTitle: "Etezaz Alhaidari | Junior Laravel Backend Developer",
-    metaDescription: "Portfolio of Etezaz Alhaidari - Junior Laravel Backend Developer and 2026 IT Graduate. Specializing in secure backend architectures, RESTful APIs, and scalable MySQL databases.",
+    metaDescription: "Portfolio of Etezaz Alhaidari - Junior Laravel Backend Developer and IT Graduate. Specializing in secure backend architectures, RESTful APIs, and scalable MySQL databases.",
     skipLink: "Skip to main content",
     brandName: "Etezaz Alhaidari",
     brandRole: "Laravel Backend",
@@ -123,7 +121,7 @@ export const translations = {
     menuToggleOpen: "Open main navigation menu",
     menuToggleClose: "Close main navigation menu",
     hero: {
-      badge: "2026 Graduate",
+      badge: "IT Graduate",
       greeting: "Hello, I am",
       name: "Etezaz Alhaidari",
       nameArabic: "إعتزاز الحيدري",
@@ -160,12 +158,10 @@ export const translations = {
       placeholderNotice: "[placeholder: Link in preparation]"
     },
     researchUI: {
-      badge: "Published Research Paper (2026)",
+      badge: "Published Research Paper",
       paperTitle: "Mechanism of Fraud Detection and Prevention in Electronic Wallets Using Artificial Intelligence",
       journalLabel: "Journal / Venue:",
       journalName: "Al-Razi University Journal of Computer Science and Technology (RUJCST - ISSN-L 3007-5084)",
-      yearLabel: "Year:",
-      yearValue: "2026",
       roleLabel: "My Contribution:",
       roleDesc: "Contributed to requirements analysis, systematic literature review, and architectural prototyping.",
       abstract: "Published peer-reviewed scientific paper investigating vulnerability detection in electronic wallets and deploying AI/ML algorithms (e.g. Random Forest and Decision Trees) to prevent real-time financial fraud and protect user privacy.",
@@ -181,15 +177,15 @@ export const translations = {
       additionalBadge: "Additional Skills:"
     },
     aboutUI: {
-      bio: "2026 graduate specializing in backend engineering and database architecture. I focus on developing resilient, scalable web solutions with Laravel, holding a rigorous commitment to clean design patterns, Sanctum-secured RESTful APIs, and relational schemas that guarantee zero data corruption in production environments.",
+      bio: "IT graduate specializing in backend engineering and database architecture. I focus on developing resilient, scalable web solutions with Laravel, holding a rigorous commitment to clean design patterns, Sanctum-secured RESTful APIs, and relational schemas that guarantee zero data corruption in production environments.",
       highlightsTitle: "Quick Facts",
       eduLabel: "Education & Degree:",
-      eduValue: "B.Sc. in Information Technology, Al-Razi University (2022 - 2026)",
+      eduValue: "B.Sc. in Information Technology, Al-Razi University",
       langLabel: "Languages:",
       langValue: "Arabic (Native) • English (Professional Working Proficiency)",
       locLabel: "Current Location:",
       locValue: "Jeddah, Saudi Arabia",
-      gradBadge: "2026 IT Graduate"
+      gradBadge: "IT Graduate"
     },
     contactUI: {
       intro: "I welcome inquiries regarding full-time backend positions (on-site or remote), technical consulting, or architectural collaborations. Reach out through your preferred channel and I will get back to you promptly:",
@@ -201,7 +197,7 @@ export const translations = {
     },
     footer: {
       copyPrefix: "All rights reserved © ",
-      copySuffix: " Etezaz Alhaidari",
+      copySuffix: "Etezaz Alhaidari",
       contactSummary: "Email: eatzazfakhr@gmail.com | WhatsApp: +967 778 119 982 | Location: Jeddah, Saudi Arabia",
       backToTop: "Back to Top"
     }

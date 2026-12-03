@@ -1225,12 +1225,6 @@ html[dir="rtl"] .icon-arrow-end {
   padding: 1rem 1.25rem;
 }
 
-@media (min-width: 600px) {
-  .research-meta-grid {
-    grid-template-columns: 1.5fr 1fr;
-  }
-}
-
 .meta-item {
   display: flex;
   flex-direction: column;

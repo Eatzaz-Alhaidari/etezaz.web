@@ -3,18 +3,8 @@
  * Etezaz Alhaidari Portfolio - Junior Laravel Backend Developer
  */
 
-import { getInitialLanguage, setLanguage, toggleLanguage, translations } from "./i18n.js?v=6";
-import { projects } from "./data/projects.js?v=6";
-
-/**
- * تحديث السنة الحالية تلقائياً في الفوتر
- */
-function updateDynamicYear() {
-  const yearElement = document.getElementById("current-year");
-  if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
-  }
-}
+import { getInitialLanguage, setLanguage, toggleLanguage, translations } from "./i18n.js?v=7";
+import { projects } from "./data/projects.js?v=7";
 
 /**
  * تحديث رسالة الواتساب الجاهزة بحسب لغة الصفحة الحالية
@@ -177,7 +167,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const initialLang = getInitialLanguage();
   setLanguage(initialLang);
   renderProjects(initialLang);
-  updateDynamicYear();
   updateContactLinks(initialLang);
 
   // إعادة بناء وتوليد العناصر التفاعلية فور تغيير اللغة
